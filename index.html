@@ -1,0 +1,1191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Holiday Campaign | OptiMA</title>
+
+  
+  <meta name="description" content="Save 20% on custom & stock OptiMA dry erase boards — handcrafted in Massachusetts. Limited-time Re‑Mark‑Able Event."><!-- Fonts (swap enabled) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Favicon -->
+  <link rel="apple-touch-icon" href="https://odoo.optimacompanies.com/document/share/300/4bd64171-b2bd-48b5-9571-bcf266893eb7" />
+  <link rel="shortcut icon" href="https://odoo.optimacompanies.com/document/share/300/4bd64171-b2bd-48b5-9571-bcf266893eb7" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <style>
+
+    :root { 
+  --promo-h: 36px;       
+  --nav-h: 64px;         
+}
+
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Montserrat', sans-serif;
+      color: #0f172a;
+      background-color: #fff;
+    }
+
+    /* PROMO BANNER */
+    .promo-banner {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 8px 14px;
+      color: #fff;
+      font-weight: 700;
+      font-size: .95rem;
+      z-index: 1001;
+      background: linear-gradient(135deg, #004e1f, #117858, #61b59b);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, .18);
+    }
+
+    .promo-banner .divider {
+      opacity: .8;
+      margin: 0 10px;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      position: fixed;
+      top: var(--promo-h);
+      /* dynamic offset */
+      left: 0;
+      right: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 24px;
+      background: #000000b3;
+      transition: background .25s ease, box-shadow .25s ease;
+      z-index: 1000;
+    }
+
+    .navbar.scrolled {
+      background: #36393E;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, .12);
+    }
+
+    .logo img {
+      height: 40px;
+      filter: drop-shadow(0 2px 4px rgba(0, 0, 0, .5));
+    }
+
+    .cta-button {
+      background: #fff;
+      color: #0957c3;
+      padding: 10px 20px;
+      border-radius: 6px;
+      font-weight: 700;
+      text-decoration: none;
+      display: inline-block;
+      transition: all .2s ease;
+    }
+
+    .cta-button:hover {
+      background: #0957c3;
+      color: #fff;
+    }
+
+    /* HERO SECTION (converted to <picture> background) */
+    .hero {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      color: #fff;
+      overflow: hidden;
+      padding-top: calc(var(--promo-h) + var(--nav-h) + 24px);
+      background: #000;
+    }
+
+    /* Mobile override */
+@media (max-width: 768px) {
+  .hero {
+    padding-top: calc(var(--promo-h) + var(--nav-h) + 16px);
+  }
+}
+
+
+    .hero-media {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0, 0, 0, 0.96), rgba(0, 0, 0, 0.10));
+      z-index: 1;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 420px;
+      gap: 60px;
+      align-items: center;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 80px 20px;
+    }
+
+    .hero-text {
+      align-self: center;
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      font-weight: 800;
+      font-size: clamp(2rem, 5vw, 3rem);
+    }
+
+    .hero .lede {
+      margin: 0 0 12px;
+      font-weight: 600;
+      font-size: 1.2rem;
+    }
+
+    .hero .body {
+      margin: 0 0 10px;
+      max-width: 64ch;
+    }
+
+    .btn-row a {
+      margin-right: 12px;
+    }
+
+
+    .form-card {
+      background: #E8EEF4;
+      color: #0f172a;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, .15);
+      position: relative;
+      min-height: 120px;
+    }
+
+    .form-card .hs-form-frame,
+    .form-card iframe.hs-form-iframe {
+      position: relative;
+      z-index: 1;
+      display: block;
+      width: 100%;
+    }
+
+    .form-card.is-loading::after {
+      content: "";
+      position: absolute;
+      inset: 12px;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #f1f5f9 25%, #e2e8f0 37%, #f1f5f9 63%);
+      background-size: 400% 100%;
+      animation: shimmer 1.2s infinite linear;
+      z-index: 0;
+    }
+
+    @keyframes shimmer {
+      0% {
+        background-position: 0% 0;
+      }
+
+      100% {
+        background-position: 100% 0;
+      }
+    }
+
+    /* SECTIONS */
+    .section {
+      padding: 80px 20px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* ===== Field Notes style product grid with hairline dividers ===== */
+    .fn-item {
+      display: grid;
+      grid-template-rows: 260px auto auto 1fr auto;
+      row-gap: 10px;
+      padding: 40px 32px;
+    }
+
+    .fn-media {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0;
+    }
+
+    .fn-item img {
+      max-height: 100%;
+      width: auto;
+      max-width: min(360px, 100%);
+      object-fit: contain;
+    }
+
+    .fn-title {
+      margin: 0;
+      line-height: 1.25;
+      min-height: calc(1.25em * 2);
+      align-items: end;
+    }
+
+    .fn-price {
+      margin: 0;
+      line-height: 1.2;
+      min-height: 1.2em;
+    }
+
+    .fn-ghost-btn {
+      background: #f7f7f7;
+      color: #0957c3;
+      padding: 10px 20px;
+      border-radius: 6px;
+      font-weight: 700;
+      text-decoration: none;
+      display: inline-block;
+      transition: all .2s ease;
+    }
+
+    .fn-ghost-btn:hover {
+      background: #0957c3;
+      color: #fff;
+    }
+
+    .fn-grid {
+      border-right: 1px solid #ececec;
+      border-bottom: 1px solid #ececec;
+    }
+
+    .fn-item {
+      border-top: 1px solid #ececec;
+      border-left: 1px solid #ececec;
+    }
+
+    :root {
+      --fn-line: #e5e7eb;
+      /* thin line color (gray-200) */
+      --fn-title: #0f172a;
+      /* slate-900 */
+      --fn-price: #b45309;
+      /* warm orange/brown */
+      --fn-btn: #cfcac2;
+      /* soft gray-tan like FN buttons */
+      --fn-btn-text: #2b2b2b;
+    }
+
+    .fn-heading {
+      font-weight: 800;
+      font-size: clamp(1.8rem, 4vw, 2.2rem);
+      text-align: center;
+      margin: 0 0 8px;
+        color: #36393E;
+
+    }
+
+    .fn-subhead {
+      text-align: center;
+         color: #36393E;
+
+      margin: 0 0 40px;
+    }
+
+    .fn-grid {
+      display: grid;
+      grid-template-columns: 2fr;
+      border-right: 1px solid var(--fn-line);
+      border-bottom: 1px solid var(--fn-line);
+    }
+
+    @media (min-width: 640px) {
+      .fn-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .fn-grid {
+        grid-template-columns: repeat(5, 1fr);
+      }
+    }
+
+    .fn-item {
+      border-top: 1px solid var(--fn-line);
+      border-left: 1px solid var(--fn-line);
+      text-align: center;
+      padding: 60px 32px;
+ background-color: #ffffff;
+      position: relative;
+    }
+
+.products-fn {
+    position: relative;
+    background-color: #ffffff;
+    color: #e9e9e9;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.6), rgb(169 169 169 / 60%)), url(https://www.transparenttextures.com/patterns/crisp-paper-ruffles.png);
+    background-attachment: fixed;
+    padding: 80px 20px;
+}
+
+
+
+    .fn-media {
+      display: block;
+      margin: 0 auto 26px;
+    }
+
+    .fn-item img {
+      display: block;
+      width: min(360px, 100%);
+      border-radius: 15px;
+      height: auto;
+      object-fit: contain;
+      transition: transform .25s ease, filter .25s ease;
+    }
+
+    .fn-item:hover img {
+      transform: translateY(-2px);
+    }
+
+    /* Typography */
+    .fn-title {
+      margin: 2px 0 10px;
+      font-weight: 800;
+      color: #36393E;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      font-size: 0.96rem;
+    }
+
+    .fn-price {
+      font-weight: 800;
+      color: #d12937;
+      font-size: 1.05rem;
+      margin-bottom: 18px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .fn-item img,
+      .fn-ghost-btn {
+        transition: none !important;
+      }
+    }
+
+    /* B2C */
+    .b2c {
+      background: #ffffff;
+    }
+
+    .b2c-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .b2c h2 {
+      margin: 0 0 10px;
+      color: #0f172a;
+      font-weight: 800;
+    }
+
+    .b2c p {
+      margin: 0 0 12px;
+    }
+
+    .bullet-list {
+      padding-left: 1.2rem;
+      margin: 8px 0 0;
+    }
+
+    .bullet-list li {
+      margin: 8px 0;
+    }
+
+    .img-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .img-grid img,
+    .hero-img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      display: block;
+    }
+
+    /* B2B */
+    .b2b {
+      background: #ffffff;
+    }
+
+    .b2b-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .b2b h2 {
+      margin: 0 0 10px;
+      color: #0f172a;
+      font-weight: 800;
+    }
+
+    .b2b p {
+      margin: 0 0 12px;
+    }
+
+    .b2b-note {
+      font-size: .9rem;
+      color: #475569;
+      margin-top: 8px;
+    }
+
+    /* ADVANTAGE SECTION */
+    .advantage {
+      position: relative;
+      color: #fff;
+      text-align: center;
+      background: url('https://odoo.optimacompanies.com/document/share/308/88df75ca-4a60-4c12-8cf7-ad00b0d8f125') center/cover no-repeat;
+      padding: 120px 20px;
+      overflow: hidden;
+    }
+
+    .advantage-overlay {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.8);
+      z-index: 1;
+    }
+
+    .advantage-inner {
+      position: relative;
+      z-index: 2;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .advantage h2 {
+      font-weight: 800;
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      margin-bottom: 20px;
+    }
+
+    .advantage .intro {
+      font-size: 1.1rem;
+      font-weight: 500;
+      margin-bottom: 30px;
+    }
+
+    .advantage .bullet-list {
+      text-align: left;
+      display: inline-block;
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #f1f5f9;
+    }
+
+    .advantage .bullet-list li {
+      margin-bottom: 10px;
+    }
+
+    .advantage {
+      position: relative;
+      z-index: 3;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .sale-banner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 10px;
+  line-height: 1.1;
+}
+
+.sale-big {
+    font-size: clamp(2rem, 6vw, 4rem);
+  font-weight: 900;
+  color: #ffb400;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+ /* letter-spacing: 0.02em; */
+  line-height: 1em;
+}
+
+.sale-code {
+  font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+  font-weight: 700;
+  color: #fff;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+}
+
+
+    /* FOOTER (sticky reveal) */
+    footer {
+      position: sticky;
+      bottom: 0;
+      top: auto;
+      z-index: 0;
+      isolation: isolate;
+      background: linear-gradient(135deg, #004e1f, #117858, #61b59b);
+      color: #fff;
+      text-align: center;
+      padding: 100px 20px;
+      font-family: 'Montserrat', sans-serif;
+      box-shadow: 0 -8px 20px rgba(0, 0, 0, 0.12);
+      overflow: hidden;
+    }
+
+    .footer-inner {
+      max-width: 700px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .footer-text-disclaimer {
+          font-style: italic;
+          font-size: x-small;
+    }
+
+    footer::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: url('https://www.transparenttextures.com/patterns/snow.png');
+      opacity: 1;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    img.footer-logo {
+      height: 50px;
+      padding-bottom: 20px;
+    }
+
+    main#page {
+      position: relative;
+      z-index: 2;
+      background: #fff;
+    }
+
+.use-cases {
+  background: #ffffff;
+
+}
+
+.use-cases .b2c-block {
+  margin-bottom: 60px;
+}
+
+.use-cases .b2c-block,
+.use-cases .b2b-block {
+
+}
+
+
+
+    .products,
+    .b2c,
+    .b2b,
+    .advantage {
+      content-visibility: auto;
+      contain-intrinsic-size: 900px;
+      /* tune per section as desired */
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .navbar,
+      .cta-button,
+      .product-card {
+        transition: none !important;
+        animation: none !important;
+      }
+    }
+
+
+    .nav-links {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+}
+
+.nav-links a {
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.nav-links a:hover {
+  opacity: 0.8;
+}
+
+/* when navbar becomes dark on scroll */
+.navbar.scrolled .nav-links a {
+  color: #fff;
+}
+
+/* Mobile-only navbar optimizations */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none !important; /* hide links on mobile */
+  }
+  .navbar {
+    padding: 12px 16px;       /* tighter padding on mobile */
+    gap: 12px;
+  }
+  .logo img {
+    height: 32px;             /* scale logo a touch */
+  }
+  .cta-button {
+    padding: 8px 12px;
+    font-size: 0.9rem;
+    line-height: 1.1;
+    white-space: nowrap;      /* keep the button on one line if possible */
+  }
+}
+
+.cta-mobile { display: none; }
+@media (max-width: 768px) {
+  .cta-desktop { display: none; }
+  .cta-mobile  { display: inline; }
+}
+
+
+/* --- HERO: better readability & stability --- */
+.hero::before {
+  /* slightly stronger overlay for legibility */
+  background: linear-gradient(to top, rgba(0,0,0,0.92), rgba(0,0,0,0.25));
+}
+
+/* keep the HubSpot form from collapsing before load */
+.form-card iframe.hs-form-iframe {
+  min-height: 560px; /* desktop default */
+}
+
+@media (max-width: 1024px) {
+  .form-card iframe.hs-form-iframe { min-height: 520px; }
+}
+
+/* --- HERO mobile layout --- */
+@media (max-width: 768px) {
+  .hero {
+    min-height: auto;
+    padding-top: calc(var(--promo-h) + var(--nav-h) + 16px);
+    padding-bottom: 28px;
+  }
+
+  .hero-media img {
+    object-position: center 35%;       /* show the good part of the image on phones */
+  }
+
+  .hero-inner {
+    grid-template-columns: 1fr;        /* stack text then form */
+    gap: 18px;
+    padding: 32px 18px 0;
+  }
+
+  .hero-text {
+    text-align: left;
+  }
+
+  .sale-big {
+    font-size: clamp(1.6rem, 5.5vw, 2.2rem);
+  }
+  .sale-code {
+    font-size: 1rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(1.4rem, 5.4vw, 1.9rem);
+    margin: 6px 0 10px;
+  }
+
+  .hero .lede,
+  .hero .body {
+    font-size: 0.98rem;
+    line-height: 1.4;
+    max-width: 60ch;
+  }
+
+  .btn-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .btn-row a {
+    margin-right: 0;                   /* gap handles spacing */
+    padding: 10px 14px;
+    font-size: 0.95rem;
+  }
+
+  .form-card {
+    padding: 14px;
+    border-radius: 10px;
+    box-shadow: 0 6px 16px rgba(0,0,0,.18);
+  }
+}
+
+/* tiny boost for very small devices */
+@media (max-width: 380px) {
+  .hero-inner { padding-left: 14px; padding-right: 14px; }
+  .btn-row a { flex: 1 1 auto; text-align: center; }
+}
+
+
+
+  
+/* Mobile section padding trim */
+@media (max-width: 768px) {
+  .section { padding: 40px 20px; }
+}
+</style>
+</head>
+
+<body>
+  <main id="page">
+    <!-- PROMO BANNER -->
+    <div class="promo-banner" role="region" aria-label="Holiday savings announcement">
+      <span aria-hidden="true">🎁</span>
+      <span>Save 20% on All Stock &amp; Custom Printed Dry Erase Boards</span>
+      <span class="divider">—</span>
+      <span style="font-weight:600; opacity:.9;">Use code Happy2026</span>
+    </div>
+
+    <!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <a href="https://mywhiteboards.com" aria-label="MyWhiteBoards Home">
+    <div class="logo">
+      <img src="https://odoo.optimacompanies.com/document/share/295/9da0628d-7f1d-4e9d-9986-52b2da2797a7" alt="MyWhiteBoards Logo" decoding="async" />
+    </div>
+  </a>
+
+  <div class="nav-links">
+    <a href="https://mywhiteboards.com/custom-printed.html">Custom Printed</a>
+    <a href="https://mywhiteboards.com/graphic-board.html">Stock Printed</a>
+    <a href="https://mywhiteboards.com/contact">Contact Us</a>
+  </div>
+
+<a href="https://mywhiteboards.com/custom-printed.html" class="cta-button" role="button">
+  <span class="cta-desktop">Shop the Re-Mark-Able Event &amp; Save 20%</span>
+  <span class="cta-mobile">Save 20%</span>
+</a>
+
+</nav>
+
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <!-- responsive background image -->
+      <div class="hero-media" aria-hidden="true">
+        <picture>
+          <source media="(min-width: 1920px)" srcset="https://odoo.optimacompanies.com/document/share/324/f3ae399c-5764-4211-9a1c-ccce1e33df21" />
+          <source media="(min-width: 1200px)" srcset="https://odoo.optimacompanies.com/document/share/324/f3ae399c-5764-4211-9a1c-ccce1e33df21" />
+          <img src="https://odoo.optimacompanies.com/document/share/324/f3ae399c-5764-4211-9a1c-ccce1e33df21" alt="" loading="eager" decoding="async" sizes="100vw" srcset="https://odoo.optimacompanies.com/document/share/324/f3ae399c-5764-4211-9a1c-ccce1e33df21 1440w" />
+        </picture>
+      </div>
+
+      <div class="hero-inner">
+        <div class="hero-text">
+
+          <div class="sale-banner">
+  <span class="sale-big">Save 20% on all Stock & Custom Printed Dry Erase Boards</span>
+
+
+
+
+          <h1>Save 20% on Custom &amp; Stock Dry Erase Boards — The Re‑Mark‑Able Event</h1>
+
+          <p class="body">
+
+          </p>
+            <span class="sale-code">Use code <strong>Happy2026</strong></span></div>
+          <div class="btn-row">
+            <a href="https://mywhiteboards.com/custom-printed.html" class="cta-button" role="button">Shop Custom Printed</a>
+            <a href="https://mywhiteboards.com/graphic-board.html" class="cta-button" role="button">Shop Stock Printed</a>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <div class="hs-form-frame" data-region="na2" data-form-id="63561d5b-50e9-432e-8be1-8ade3daffd9d" data-portal-id="244118658"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS -->
+    <section class="section products-fn" id="featured-products">
+      <div class="container">
+        <h2 class="fn-heading">Featured Products</h2>
+        <p class="fn-subhead">
+                    This is the season for making an impression. Whether you're printing the perfect,
+            one-of-a-kind present for someone special or gearing up for a productive new year,
+            our entire collection of printed dry erase products is now 20% off. Give a gift that lasts
+            or invest in a tool for success, handcrafted in our Shrewsbury, Massachusetts factory.
+        </p>
+
+        <div class="fn-grid">
+          <!-- CARD 1 -->
+          <article class="fn-item">
+            <a href="https://mywhiteboards.com/custom-printed.html" class="fn-media">
+              <img src="https://odoo.optimacompanies.com/document/share/310/72c1d519-d6a5-4816-8921-24ba59be3c29" alt="Custom Printed Whiteboards" loading="lazy" decoding="async" sizes="(min-width: 1024px) 20vw, (min-width: 640px) 40vw, 90vw" srcset="https://odoo.optimacompanies.com/document/share/310/72c1d519-d6a5-4816-8921-24ba59be3c29 480w" />
+            </a>
+            <h3 class="fn-title">Custom Printed</h3>
+            <div class="fn-price">Starting at $149.95</div>
+            <a href="https://mywhiteboards.com/custom-printed.html" class="fn-ghost-btn">Shop Now</a>
+          </article>
+
+          <!-- CARD 2 -->
+          <article class="fn-item">
+            <a href="https://mywhiteboards.com/whiteboards-dry-erase-boards/student-lapboards.html" class="fn-media">
+              <img src="https://odoo.optimacompanies.com/document/share/311/2c8229d8-df12-480c-82c0-ca81e4bc9d30" alt="Custom Printed Whiteboards" loading="lazy" decoding="async" sizes="(min-width: 1024px) 20vw, (min-width: 640px) 40vw, 90vw" srcset="https://odoo.optimacompanies.com/document/share/311/2c8229d8-df12-480c-82c0-ca81e4bc9d30 480w" />
+            </a>
+            <h3 class="fn-title">Lapboards</h3>
+            <div class="fn-price">Starting at $11.86</div>
+            <a href="https://mywhiteboards.com/whiteboards-dry-erase-boards/student-lapboards.html" class="fn-ghost-btn">Shop Now</a>
+          </article>
+
+          <!-- CARD 3 -->
+          <article class="fn-item">
+            <a href="https://mywhiteboards.com/graphic-board.html" class="fn-media">
+              <img src="https://odoo.optimacompanies.com/document/share/313/808aa1fd-777a-4375-9f93-ad9cae38fc17" alt="Stock Printed Whiteboards" loading="lazy" decoding="async" sizes="(min-width: 1024px) 20vw, (min-width: 640px) 40vw, 90vw" srcset="https://odoo.optimacompanies.com/document/share/313/808aa1fd-777a-4375-9f93-ad9cae38fc17 480w" />
+            </a>
+            <h3 class="fn-title">Stock Printed</h3>
+            <div class="fn-price">Starting at $124.91</div>
+            <a href="https://mywhiteboards.com/graphic-board.html" class="fn-ghost-btn">Shop Now</a>
+          </article>
+
+          <!-- CARD 4 -->
+          <article class="fn-item">
+            <a href="https://mywhiteboards.com/year-calendars" class="fn-media">
+              <img src="https://odoo.optimacompanies.com/document/share/325/75e179de-a8aa-4644-8b2a-dc77ed6e7261" alt="Yearly Planning Calendar" loading="lazy" decoding="async" sizes="(min-width: 1024px) 20vw, (min-width: 640px) 40vw, 90vw" srcset="https://odoo.optimacompanies.com/document/share/325/75e179de-a8aa-4644-8b2a-dc77ed6e7261 480w" />
+            </a>
+            <h3 class="fn-title">Yearly Planning Calendar</h3>
+                            <div class="fn-price">Starting at $104.51</div>
+            <a href="https://mywhiteboards.com/year-calendars" class="fn-ghost-btn">Shop Now</a>
+          </article>    
+
+
+          
+          <!-- CARD 5 -->
+          <article class="fn-item">
+            <a href="https://mywhiteboards.com/music-staff-dry-erase-boards.html" class="fn-media">
+              <img src="https://odoo.optimacompanies.com/document/share/326/6f4f9bc4-a1a9-46b5-b124-ba66fb0ee899" alt="Yearly Planning Calendar" loading="lazy" decoding="async" sizes="(min-width: 1024px) 20vw, (min-width: 640px) 40vw, 90vw" srcset="https://odoo.optimacompanies.com/document/share/326/6f4f9bc4-a1a9-46b5-b124-ba66fb0ee899 480w" />
+            </a>
+            <h3 class="fn-title">Music Staff</h3>
+                            <div class="fn-price">Starting at $34.81</div>
+            <a href="https://mywhiteboards.com/music-staff-dry-erase-boards.html" class="fn-ghost-btn">Shop Now</a>
+          </article>    
+
+
+
+
+
+
+
+        </div>
+      </div>
+    </section>
+
+<!-- USE CASES -->
+<section class="section use-cases" id="use-cases">
+  <div class="container">
+
+    <!-- BLOCK: HOME / B2C -->
+    <div class="b2c-block">
+      <div class="b2c-grid">
+        <div>
+          <img
+            class="hero-img"
+            src="https://odoo.optimacompanies.com/document/share/323/9ed85d66-59af-4fd7-bd93-231d210cee17"
+            alt="Family command center whiteboard"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div>
+          <h2>For Your Home: Print the Perfect, Personal Present</h2>
+          <p>
+            This holiday, give a gift that’s truly remarkable. Our custom printed boards are a thoughtful,
+            practical, and personal present that will be used and appreciated all year long.
+          </p>
+          <ul class="bullet-list">
+            <li><strong>Personalized Family Command Centers:</strong> Add your family name to a beautiful, ghost-proof calendar and chore chart.</li>
+            <li><strong>Custom Sports &amp; Coaching Boards:</strong> Surprise the coach in your life with a professional-grade board featuring their team's logo and colors.</li>
+            <li><strong>Educational Lapboards &amp; More:</strong> From music staffs to manuscript lines, give the gift of interactive learning.</li>
+          </ul>
+          <p class="cta-wrap">
+            <a class="fn-ghost-btn" href="https://mywhiteboards.com/custom-printed.html" role="button">➡ Shop Custom Printed Whiteboards</a>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- BLOCK: BUSINESS / B2B -->
+    <div class="b2b-block">
+      <div class="b2b-grid">
+        <div>
+          <img
+            class="hero-img"
+            src="https://odoo.optimacompanies.com/document/share/322/726d6a3d-58c7-46f1-a511-d1d664c03052"
+            alt="Modern office team planning"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div>
+          <h2>For Your Business: Make Your New Year Re-Mark-Able</h2>
+          <p>
+            Use your remaining 2025 budget to invest in clarity and productivity for 2026.
+            Our professional printed boards are the perfect tool to get your entire team on the same page.
+          </p>
+          <ul class="bullet-list">
+            <li><strong>Custom KPI &amp; Production Trackers:</strong> Visualize your goals with a board designed for your manufacturing floor or office team.</li>
+            <li><strong>Professional Planning Calendars:</strong> Map out projects and deadlines for the entire year on a large-format, American-made planning board.</li>
+            <li><strong>Branded In/Out &amp; Staffing Boards:</strong> Enhance your office with a board featuring your company logo for a polished look.</li>
+          </ul>
+          <p class="cta-wrap">
+            <a class="fn-ghost-btn" href="https://mywhiteboards.com/graphic-board.html" role="button">➡ Shop Stock Printed Whiteboards</a>
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Mobile-friendly layout styling -->
+<style>
+  @media (max-width: 768px) {
+    .b2c-grid, .b2b-grid {
+      display: block;
+    }
+
+    .b2c-block, .b2b-block {
+      margin-bottom: 40px;
+    }
+
+    .use-cases .hero-img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 12px;
+      margin-bottom: 14px;
+      box-shadow: 0 4px 10px rgba(0,0,0,.05);
+    }
+
+    .use-cases h2 {
+      margin: 4px 0 8px;
+      font-weight: 800;
+      font-size: clamp(1.25rem, 4.8vw, 1.6rem);
+      color: #36393E;
+    }
+
+    .use-cases p {
+      margin: 6px 0 10px;
+      line-height: 1.5;
+    }
+
+    .use-cases .bullet-list {
+      margin: 8px 0 12px;
+      padding-left: 1.1rem;
+    }
+
+    .use-cases .bullet-list li {
+      margin: 8px 0;
+    }
+
+    /* center the CTA */
+    .cta-wrap {
+      display: flex;
+      justify-content: center;
+      margin-top: 18px;
+    }
+
+    .use-cases .fn-ghost-btn {
+      display: inline-block;
+      text-align: center;
+      padding: 10px 16px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      border-radius: 6px;
+      width: auto;
+    }
+  }
+
+  /* Larger screens keep two-column layout */
+  @media (min-width: 769px) {
+    .b2c-grid, .b2b-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .cta-wrap {
+      margin-top: 14px;
+    }
+  }
+</style>
+
+
+    <!-- ADVANTAGE -->
+    <section class="section advantage" id="advantage">
+      <div class="advantage-overlay"></div>
+      <div class="advantage-inner">
+        <h2>The OptiMA® Printing Advantage: A Better Board, Guaranteed</h2>
+        <p class="intro">
+          Every printed product we sell is backed by the promise of our own factory and our exclusive manufacturing processes.
+        </p>
+        <ul class="bullet-list">
+          <li><strong>Exclusive OptiPrint® Method:</strong> Your design is permanently sealed under a crystal-clear surface.</li>
+          <li><strong>5-Year Ghost-Proof Warranty:</strong> Guaranteed to erase cleanly every single time for five years.</li>
+          <li><strong>Proudly Made in the USA:</strong> Crafted by our skilled team in Shrewsbury, MA.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <a href="https://mywhiteboards.com" aria-label="MyWhiteBoards Home">
+        <img src="https://odoo.optimacompanies.com/document/share/302/138ffe18-bada-4439-97b0-1eee657b825b" alt="MyWhiteBoards xmas Logo" class="footer-logo" loading="lazy" decoding="async" />
+        <p class="footer-text">
+      </a>
+      Happy Holidays from the MyWhiteBoards family! Since 1987, we've been helping people share ideas,
+      stay organized, and bring creativity to life all year round.
+      </p>
+
+              <p class="footer-text-disclaimer">
+Limited offer valid 11/17/2025 - 1/31/2026 based on product availability. The offer may not be combined with other coupons or savings offers. The offer is valid on mywhiteboards.com or when placing an order through customer service by calling 866-366-1500
+      </p>
+
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+      <p class="footer-note">
+        © <span id="year"></span> MyWhiteBoards.com | Proudly made in Massachusetts.
+      </p>
+
+      <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+      </script>
+    </div>
+  </footer>
+
+  <!-- JS: navbar scroll state (adds .scrolled class) -->
+  <script>
+    window.addEventListener('scroll', function () {
+      const nav = document.getElementById('navbar');
+      nav.classList.toggle('scrolled', window.scrollY > 10);
+    });
+  </script>
+
+  <!-- JS: compute promo + nav heights and expose as CSS vars -->
+  <script>
+    (function () {
+      function setOffsets() {
+        const banner = document.querySelector('.promo-banner');
+        const nav = document.getElementById('navbar');
+
+        const promoH = banner ? Math.ceil(banner.getBoundingClientRect().height) : 0;
+        const navH = nav ? Math.ceil(nav.getBoundingClientRect().height) : 0;
+
+        document.documentElement.style.setProperty('--promo-h', promoH + 'px');
+        document.documentElement.style.setProperty('--nav-h', navH + 'px');
+      }
+
+      ['DOMContentLoaded', 'load', 'resize', 'scroll'].forEach(evt =>
+        window.addEventListener(evt, setOffsets)
+      );
+
+      if ('ResizeObserver' in window) {
+        const ro = new ResizeObserver(setOffsets);
+        const banner = document.querySelector('.promo-banner');
+        const nav = document.getElementById('navbar');
+        if (banner) ro.observe(banner);
+        if (nav) ro.observe(nav);
+      }
+
+      setOffsets();
+    })();
+  </script>
+
+  <!-- JS: HubSpot form skeleton shimmer + ready hook -->
+  <script>
+    (function () {
+      const container = document.querySelector('.form-card');
+      if (!container) return;
+
+      const tryBind = () => {
+        const iframe = container.querySelector('iframe.hs-form-iframe');
+        if (iframe) {
+          const onReady = () => container.classList.remove('is-loading');
+          iframe.addEventListener('load', onReady, { once: true });
+          // safety timeout in case load event is missed
+          setTimeout(() => container.classList.remove('is-loading'), 3000);
+          return true;
+        }
+        return false;
+      };
+
+      const t0 = performance.now();
+      const poll = setInterval(() => {
+        if (tryBind() || performance.now() - t0 > 6000) clearInterval(poll);
+      }, 100);
+    })();
+  </script>
+
+  <!-- HubSpot form embed -->
+  <script src="https://js-na2.hsforms.net/forms/embed/244118658.js" defer></script>
+
+
+
+</body>
+
+</html>
